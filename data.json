@@ -1,0 +1,64 @@
+{
+    "id": 1,
+    "username": "junedshaikh",
+    "full_name": "Juned Shaikh",
+    "profile_photo": "https://yourimageurl.com/photo.jpg",
+    "bio": "Angular & .Net Developer | FullStack Developer",
+    "email": "sjuneds128@gmail.com",
+    "phone": "+91-8806616157",
+    "location": "India",
+    "portfolio_website": "",
+    "github_url": "https://github.com/junedshaikh12",
+    "linkedin_url": "",
+    "twitter_url": "",
+    "instagram_url": "https://instagram.com/kaif_juned",
+    "youtube_url": "",
+    "skills": [
+        "Angular",
+        ".NET",
+        "JavaScript",
+        "TypeScript"
+    ],
+    "programming_languages": [
+        "JavaScript",
+        "TypeScript",
+        "C#"
+    ],
+    "frameworks": [
+        "Angular",
+        "React",
+        ".NET"
+    ],
+    "tools": [
+        "Git",
+        "VS Code",
+        "Docker"
+    ],
+    "experience_years": 2,
+    "current_company": "",
+    "education": "B.Tech Information Technology",
+    "certifications": [
+        "Angular Certification"
+    ],
+    "projects": [
+        "E-commerce App",
+        "Parking Management System"
+    ],
+    "achievements": [
+        "Employee of the Month"
+    ],
+    "hobbies": [
+        "Coding",
+        "Gaming"
+    ],
+    "availability_for_hire": true,
+    "resume_url": "",
+    "preferred_work_type": "Remote",
+    "languages_spoken": [
+        "English",
+        "Hindi",
+        "Marathi",
+        "German"
+    ],
+    "created_at": "2026-02-24"
+}
